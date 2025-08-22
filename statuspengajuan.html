@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Status Pengajuan Klaim</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #e5e7eb;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .box {
+      background-color: #003366;
+      color: white;
+      padding: 15px;
+      border-radius: 15px;
+      width: 48%;
+    }
+
+    .box ul {
+      list-style: none;
+      padding-left: 0;
+      margin: 0;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .ditolak {
+      background: #fef2f2;
+      border: 2px solid #f87171;
+      color: #7f1d1d;
+    }
+
+    .ditolak h2 {
+      color: #b91c1c;
+    }
+
+    .ditolak .box {
+      background-color: #7f1d1d;
+    }
+
+    .progress span {
+      margin-right: 5px;
+    }
+
+    hr {
+      margin: 40px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- STATUS DIPROSES -->
+  <div class="container">
+    <h2>Status Pengajuan Klaim<br>Kendaraan Bermotor</h2>
+    <div class="row">
+      <div class="box">
+        <strong>Informasi Pengajuan Klaim</strong><br><br>
+        <ul>
+          <li>No. Pengajuan Klaim : KLM1234567B</li>
+          <li>Nama : Budi Santoso</li>
+          <li>Kendaraan : Toyota Avanza</li>
+          <li>Tgl Pengajuan : 01 Mei 2025</li>
+        </ul>
+      </div>
+      <div class="box">
+        <strong>Progress Pengajuan</strong><br><br>
+        <ul class="progress">
+          <li><span style="color: green;">🟢</span> Pengajuan</li>
+          <li><span style="color: orange;">🟡</span> Ditinjau</li>
+          <li><span style="color: blue;">🔵</span> Disetujui</li>
+          <li><span style="color: gray;">⚪</span> Diperbaiki</li>
+          <li>⚪ Selesai</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- STATUS DITOLAK -->
+  <div class="container ditolak">
+    <h2>Pengajuan Klaim Ditolak</h2>
+    <div class="row">
+      <div class="box">
+        <strong>Informasi Pengajuan Klaim</strong><br><br>
+        <ul>
+          <li>No. Pengajuan Klaim : KLM7654321Z</li>
+          <li>Nama : Rina Widya</li>
+          <li>Kendaraan : Honda Brio</li>
+          <li>Tgl Pengajuan : 28 April 2025</li>
+        </ul>
+      </div>
+      <div class="box">
+        <strong>Status Klaim</strong><br><br>
+        <p style="color: #f87171;">🔴 Ditolak</p>
+        <p>Alasan: Dokumen tidak lengkap atau tidak sesuai syarat pengajuan klaim.</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
